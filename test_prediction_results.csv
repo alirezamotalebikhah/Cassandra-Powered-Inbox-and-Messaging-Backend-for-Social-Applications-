@@ -1,0 +1,2 @@
+mode,sample_events,sample_followers,sample_event_records,sample_follower_records,predicted_event_time_min,predicted_follow_time_min,predicted_total_hours,timestamp
+test_with_prediction,1,1,1000000,26857,4.0,0.5,0.07,2025-11-02T13:07:09.835255

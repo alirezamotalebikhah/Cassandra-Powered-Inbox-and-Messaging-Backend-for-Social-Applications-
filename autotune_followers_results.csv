@@ -1,0 +1,3 @@
+data_type,method,batch_size,max_inflight,total_records,total_batches,errors,total_time_sec,throughput_rec_sec,timestamp
+followers,batch_autotune,55,512,31744160,1016393,15,462.62,68618.76,2025-11-02T19:19:32.845671
+followers,batch_autotune,39,512,29822506,1152684,0,478.72,62295.78,2025-11-06T14:27:29.655943

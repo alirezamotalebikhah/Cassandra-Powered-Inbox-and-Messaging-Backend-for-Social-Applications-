@@ -1,0 +1,8 @@
+alireza@alireza-VMware-Virtual-Platform:~/workspace/cassandra/project/01_rev$ docker run -d --name cassandra-batchmode cassandra:latest
+9c10472f03f1db28d99896614884b1f43b59d1ca41f9c6949ddaf27ca2a833c2
+alireza@alireza-VMware-Virtual-Platform:~/workspace/cassandra/project/01_rev$ docker run -d --name cassandra-recordmode cassandra:latest
+4407acf9cf7b05a5c6b3ece3b7c5a027d0ceb427ca3f546dd0eb1f9a2cd807de
+alireza@alireza-VMware-Virtual-Platform:~/workspace/cassandra/project/01_rev$ docker ps 
+CONTAINER ID   IMAGE              COMMAND                  CREATED          STATUS          PORTS                                         NAMES
+4407acf9cf7b   cassandra:latest   "docker-entrypoint.s…"   7 seconds ago    Up 6 seconds    7000-7001/tcp, 7199/tcp, 9042/tcp, 9160/tcp   cassandra-recordmode
+9c10472f03f1   cassandra:latest   "docker-entrypoint.s…"   22 seconds ago   Up 21 seconds   7000-7001/tcp, 7199/tcp, 9042/tcp, 9160/tcp   cassandra-batchmode

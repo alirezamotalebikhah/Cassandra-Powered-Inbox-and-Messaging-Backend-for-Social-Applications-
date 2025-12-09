@@ -1,0 +1,12 @@
+{
+  "data_type": "followers",
+  "method": "batch_autotune",
+  "batch_size": 39,
+  "max_inflight": 512,
+  "total_records": 29822506,
+  "total_batches": 1152684,
+  "errors": 0,
+  "total_time_sec": 478.72,
+  "throughput_rec_sec": 62295.78,
+  "timestamp": "2025-11-06T14:27:29.655943"
+}

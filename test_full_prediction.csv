@@ -1,0 +1,2 @@
+mode,sample_event_files,sample_follower_files,sample_event_records,sample_follower_records,predicted_event_records,predicted_follower_records,predicted_event_time_min,predicted_follow_time_min,predicted_total_hours,predicted_event_throughput,predicted_follower_throughput,timestamp
+test_with_full_prediction,2,2,2000000,53737,100000000,26868500,149.3,54.6,3.4,11166,8204,2025-11-06T13:28:28.538700

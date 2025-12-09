@@ -1,0 +1,17 @@
+{
+  "data_type": "events",
+  "method": "async_record_by_record",
+  "concurrency": 100,
+  "total_records": 2000000,
+  "posts": 2000000,
+  "likes": 0,
+  "errors": 0,
+  "total_time_sec": 179.11,
+  "total_time_hours": 0.05,
+  "throughput_rec_sec": 11166.1,
+  "avg_latency_ms": 5.17,
+  "p50_latency_ms": 5.03,
+  "p95_latency_ms": 8.06,
+  "p99_latency_ms": 15.03,
+  "timestamp": "2025-11-06T13:28:21.981804"
+}

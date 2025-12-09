@@ -1,0 +1,3 @@
+data_type,method,batch_size,max_inflight,total_records,posts,likes,total_batches,errors,total_time_sec,throughput_rec_sec,timestamp
+events,batch_autotune,40,401,18876281,10000000,90000000,2464444,101,2558.08,7379.08,2025-11-02T19:11:50.213957
+events,batch_autotune,38,370,22131952,10000000,90000000,2167520,110,2339.45,9460.3,2025-11-06T14:19:30.921154

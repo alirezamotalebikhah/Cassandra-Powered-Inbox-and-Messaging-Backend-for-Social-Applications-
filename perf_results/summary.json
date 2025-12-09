@@ -1,0 +1,31 @@
+{
+  "timestamp": "2025-11-06 16:42:24",
+  "query_results": [
+    {
+      "concurrency": 10,
+      "avg_latency_ms": 7.225412607192993,
+      "throughput_req_per_sec": 1374.7268526575963,
+      "requests": 2000,
+      "total_time_sec": 1.4548344612121582
+    },
+    {
+      "concurrency": 50,
+      "avg_latency_ms": 23.89737570285797,
+      "throughput_req_per_sec": 2061.3793383078405,
+      "requests": 2000,
+      "total_time_sec": 0.970224142074585
+    },
+    {
+      "concurrency": 100,
+      "avg_latency_ms": 20.777177810668945,
+      "throughput_req_per_sec": 3435.383192741825,
+      "requests": 2000,
+      "total_time_sec": 0.582176685333252
+    }
+  ],
+  "resource_logs": [
+    "resources_conc_10.csv",
+    "resources_conc_50.csv",
+    "resources_conc_100.csv"
+  ]
+}

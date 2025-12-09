@@ -1,0 +1,2 @@
+timestamp,cpu_percent,memory_percent,disk_read_MB,disk_write_MB,net_sent_MB,net_recv_MB
+2025-11-06 16:42:23,0.3,95.6,113546.952704,4062.099456,87.504387,918.771909

@@ -1,0 +1,14 @@
+{
+  "data_type": "events",
+  "method": "batch_autotune",
+  "batch_size": 38,
+  "max_inflight": 370,
+  "total_records": 22131952,
+  "posts": 10000000,
+  "likes": 90000000,
+  "total_batches": 2167520,
+  "errors": 110,
+  "total_time_sec": 2339.45,
+  "throughput_rec_sec": 9460.3,
+  "timestamp": "2025-11-06T14:19:30.921154"
+}

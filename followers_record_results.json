@@ -1,0 +1,15 @@
+{
+  "data_type": "followers",
+  "method": "async_record_by_record",
+  "concurrency": 100,
+  "total_records": 53737,
+  "errors": 0,
+  "total_time_sec": 6.55,
+  "total_time_hours": 0.0,
+  "throughput_rec_sec": 8198.94,
+  "avg_latency_ms": 7.38,
+  "p50_latency_ms": 7.18,
+  "p95_latency_ms": 10.92,
+  "p99_latency_ms": 23.73,
+  "timestamp": "2025-11-06T13:28:28.538496"
+}
